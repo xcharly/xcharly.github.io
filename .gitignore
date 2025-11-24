@@ -1,0 +1,35 @@
+# -----------------------------
+# Jekyll build / output
+# -----------------------------
+build/
+_site/
+
+# -----------------------------
+# Jekyll caches
+# -----------------------------
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# -----------------------------
+# Ruby / Bundler
+# -----------------------------
+/vendor/bundle
+*.gem
+*.rbc
+.bundle
+
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------------
+# IDE / editor files
+# -----------------------------
+.idea/
+.vscode/
+*.swp
+*~ 
